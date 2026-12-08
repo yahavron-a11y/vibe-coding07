@@ -1,0 +1,32 @@
+{
+  "build_countries.py": {
+    "mtime": 1796747405.2477822,
+    "seen": 1796748609.1404514,
+    "ast_hash": "80453747657c4eb87f7c6fc10b0f4991",
+    "semantic_hash": "80453747657c4eb87f7c6fc10b0f4991"
+  },
+  "build_nobel.py": {
+    "mtime": 1796747906.0140288,
+    "seen": 1796748609.140457,
+    "ast_hash": "aaa5924d96bf07fd929923ea46022653",
+    "semantic_hash": "aaa5924d96bf07fd929923ea46022653"
+  },
+  "L07-RAG-KG-Remote_slides/L07-RAG-KG-Remote_slides.html": {
+    "mtime": 1796724661.0,
+    "seen": 1796748609.1404598,
+    "ast_hash": "1886b752b12ec1aa2173bb55801b8161",
+    "semantic_hash": "1886b752b12ec1aa2173bb55801b8161"
+  },
+  "graphify-out/converted/countries_22812207.md": {
+    "mtime": 1796748103.0854356,
+    "seen": 1796748609.1404617,
+    "ast_hash": "fca029dcf1a108a6c8facfc5c7d59758",
+    "semantic_hash": "fca029dcf1a108a6c8facfc5c7d59758"
+  },
+  "graphify-out/converted/nobel_622da880.md": {
+    "mtime": 1796748103.1204407,
+    "seen": 1796748609.140463,
+    "ast_hash": "bd233c798e22afee81f7c6f21517d686",
+    "semantic_hash": "bd233c798e22afee81f7c6f21517d686"
+  }
+}
